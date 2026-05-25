@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="title-bar">
+        <div id="seta-direita" onclick="goBack()"></div>
+        <div id="seta-esquerda" onclick="goForward()"></div>
+        <input type="text" id="search" placeholder="Search or type URL...">
+            <div id="search-icon"></div>
+            <div id="refresh-icon" onclick="refreshPage()"></div>
+        </input>
+        <div id="tab-count" onclick="toggleTabSwitcher()"></div>
+        <div id="add-window" onclick="addTab()"></div>
+        <div id="exit" onclick="exitApp()">X</div>
+    </div>
+    
+    <div id="webview-container"></div>
+
+    <div id="tab-switcher" class="tab-switcher hidden">
+        <div class="tab-switcher-header">
+            <span class="tab-switcher-title">Tabs</span>
+            <div class="tab-switcher-close" onclick="toggleTabSwitcher()">✕</div>
+        </div>
+        <div class="tab-switcher-grid" id="tab-grid"></div>
+        <div class="tab-switcher-footer">
+            <div class="tab-switcher-new" onclick="addTab(); toggleTabSwitcher();">
+                <span>+ New Tab</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
