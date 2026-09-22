@@ -1,15 +1,8 @@
 {
-  "name": "webinfinitybrowser",
+  "name": "oly-app",
   "version": "1.0.0",
-  "description": "browser",
-  "main": "main.js",
+  "main": "main.js", 
   "scripts": {
-    "start": "electron . --no-sandbox",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "SingularyStudios",
-  "license": "MIT",
-  "devDependencies": {
-    "electron": "v42.2.0"
+    "start": "electron ."
   }
 }
