@@ -84,8 +84,8 @@ body {
   border-radius: 1vw;
   padding: 15px;
   transition: 0.5s;
-  position: relative;
-  left: 85%;
+  position: fixed;
+  left: 90%;
 }
 
 #menu{
@@ -96,6 +96,7 @@ body {
   top: 9%;
   background: rgb(48, 48, 48);
   border-radius: 2vw;
+  display: none;
 }
 
 #seta-direita,
@@ -176,9 +177,9 @@ body {
 #exit {
   background-color: red;
   padding: 10px 10px;
-  position: fixed;
-  right: 0.5%;
-  top: 3%;
+  position: absolute;
+  left: 97%;
+  top: 50%;
   transform: translate(-50%, -50%);
   color: rgba(255, 255, 255, 0.7);
   border-radius: 100vw;

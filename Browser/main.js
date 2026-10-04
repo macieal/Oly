@@ -6,7 +6,8 @@ const createWindow = () => {
     height: 600,
     autoHideMenuBar: true,
     frame: false,
-    icon: "Icons/arrow.png",
+    icon: "Icons/hexagon.png",
+    fullscreen: true,
     webPreferences: {
       webviewTag: true,
       nodeIntegration: true,
@@ -15,6 +16,10 @@ const createWindow = () => {
   })
 
   win.loadFile('index.html')
+
+  win.webContents.openDevTools()
+
+  win.maximize()
 }
 
 app.whenReady().then(() => {
