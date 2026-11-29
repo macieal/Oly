@@ -1,2 +1,0 @@
-cd Browser
-npm install
