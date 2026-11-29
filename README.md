@@ -3,6 +3,10 @@ Seja bem vindo(a) ao repositorio do nosso programa Oly um navegador de código a
 
 ## Como rodar?
 ### Linux/MacOS
-- Instale o node.js em "https://nodejs.org/pt-br", se for linux instale com, Ubuntu/Debian: ```sudo apt install nodejs electron``` distros baseadas em Fedora/Red Hat: ```sudo dnf install nodejs electron``` ou se for arch linux use: ```sudo pacman -S electron nodejs``` e se for outra distro instale pelo pacote que sua distro oferece.
+- Instale o nodejs em "https://nodejs.org/pt-br", se for linux instale com, Ubuntu/Debian: ```sudo apt install nodejs electron``` distros baseadas em Fedora/Red Hat: ```sudo dnf install nodejs electron``` ou se for arch linux use: ```sudo pacman -S electron nodejs``` e se for outra distro instale pelo pacote que sua distro oferece.
 - Use o comando ```chmod +x start.sh``` - para dar permissão ao arquivo para executar o Oly.
-- Após rodar o comando a cima rode ```./start````.
+- Após rodar o comando a cima rode ```./start```.
+
+### Windows
+- instale o nodejs em "https://nodejs.org/pt-br" para a versão do seu windows seja ele até 32 bits ou qualquer.
+- abra o start.bat
