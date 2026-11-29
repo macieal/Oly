@@ -8,5 +8,7 @@ Seja bem vindo(a) ao repositorio do nosso programa Oly um navegador de código a
 - Após rodar o comando a cima rode ```./start```.
 
 ### Windows
-- instale o nodejs em "https://nodejs.org/pt-br" para a versão do seu windows seja ele até 32 bits ou qualquer.
-- abra o start.bat
+- Instale o nodejs em "https://nodejs.org/pt-br" para a versão do seu windows seja ele até 32 bits ou qualquer.
+- Abra o arquivo start.bat para executar o navegador
+
+Feito por SingularyStudios com carinho. ❤️
