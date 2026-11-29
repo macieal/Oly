@@ -1,5 +1,6 @@
 # Oly
 Seja bem vindo(a) ao repositorio do nosso programa Oly um navegador de código aberto, se sinta-se a vontade para explorar o código.
+versão: 28.11.2026.103
 
 ## Como rodar?
 ### Linux/MacOS
