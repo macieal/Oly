@@ -7,7 +7,7 @@ const createWindow = () => {
     autoHideMenuBar: true,
     frame: false,
     icon: "Icons/hexagon.png",
-    fullscreen: true,
+    fullscreen: false,
     webPreferences: {
       webviewTag: true,
       nodeIntegration: true,

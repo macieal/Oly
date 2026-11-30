@@ -1,4 +1,6 @@
 const wv = document.getElementById("webview-container");
+const form = document.getElementById("searchForm");
+const input = document.getElementById("search");
 
 function goBack() {
   wv.goBack();
@@ -16,8 +18,8 @@ function refreshPage() {
 }
 
 function exitApp() {
-  window.close();
   console.log("[Fim da aplicação]");
+  window.close();
 }
 
 function exitmenu() {
@@ -27,7 +29,17 @@ function exitmenu() {
 
 function openmenu() {
   setTimeout(() => {
-    document.getElementById("menu").style.display = "block";
+    document.getElementById("menu").style.display = "grid";
   }, 100);
   console.log("[Menu abriu]");
 }
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const url = input.value.trim();
+
+  if (url) {
+    wv.loadURL(url);
+  }
+});

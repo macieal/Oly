@@ -6,25 +6,47 @@
     <title>Oly</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body onclick="exitmenu()">
-    <div class="title-bar">
+  <body>
+    <div class="title-bar" onclick="exitmenu()">
       <div id="seta-direita" onclick="goBack()"></div>
       <div id="seta-esquerda" onclick="goForward()"></div>
-      <input type="text" id="search" placeholder="Search or type URL...">
+      
+      <form id="searchForm">
+        <input type="text" id="search" placeholder="Search or type URL...">
         <div id="search-icon"></div>
         <div id="refresh-icon" onclick="refreshPage()"></div>
       </input>
+      </form>
+
       <div id="menu-icon" onclick="openmenu()"></div>
-      <div id="menu"></div>
+      <div id="menu">
+        <button class="menu-btn">Custom HTML</button>
+        <button class="menu-btn">About Oly</button>
+      </div>
       <div id="exit" onclick="exitApp()"></div>
     </div>
 
+    <textarea id="editor" oninput="compileCSS(this)" placeholder="Digite seu CSS aqui..."></textarea>
+
+    <!--
+   <style>
+    *{background:white!important;}
+   <style>
+
+    https://exemple.com
+    -->
+
     <webview
       onclick="exitmenu()"
-      src="./Home/index.html"
+      src="./Home/home.html"
       id="webview-container"
     ></webview>
 
-    <script src="./script.js"></script>
+    <script>
+      function compileCSS(field) {
+        document.getElementById("dynamicCSS").textContent = field.value;
+      }
+    </script>
+    <script src="script.js"></script>
   </body>
 </html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Oly</title>
+    <link rel="shortcut icon" href="./images/hexagon.png" type="image/x-icon">
+    <style>
+        body {
+            background-position: 50% 50%;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            height: 100vh;
+            overflow: hidden;
+            display: grid;
+            place-items: center;
+            background-color: rgb(90, 90, 90);
+            background-image: url("./universe.png");
+            background-position: center center;
+            background-size: cover;
+        }
+
+        form {
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        #pesquisar {
+            padding: 25px;
+            width: 30vw;
+            font-size: 16px;
+            border-radius: 5px;
+            border: solid 0.1vw black;
+            transition: 0.6s;
+            position: fixed;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%) scale(1);
+            z-index: 50;
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        #pesquisar:focus {
+            outline: none;
+            box-shadow: none;
+            transform: scale(1.05);
+            border-radius: 5px;
+            transform: translate(-50%, -50%) scale(1.1);
+            background: rgba(255, 255, 255, 1)
+        }
+    </style>
+</head>
+<body>
+    <form id="searchForm">
+        <input type="text" placeholder="Enter your search..." id="pesquisar" required />
+    </form>
+    <script>
+    const form = document.getElementById('searchForm');
+    const input = document.getElementById('pesquisar');
+
+    form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const query = input.value.trim();
+        if (query) {
+            const url = `https://duckduckgo.com/?ia=web&origin=funnel_home_website&t=h_&q=${encodeURIComponent(query)}`;
+            window.location.href = url;
+        }
+    });
+    </script>
+</body>
+</div>
+</html>
