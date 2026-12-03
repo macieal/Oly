@@ -13,20 +13,23 @@
       
       <form id="searchForm">
         <input type="text" id="search" placeholder="Search or type URL...">
-        <div id="search-icon"></div>
-        <div id="refresh-icon" onclick="refreshPage()"></div>
-      </input>
+          <div id="search-icon"></div>
+          <div id="refresh-icon" onclick="refreshPage()"></div>
+        </input>
       </form>
 
       <div id="menu-icon" onclick="openmenu()"></div>
-      <div id="menu">
-        <button class="menu-btn">Custom HTML</button>
+       <div id="menu">
+        <button class="menu-btn"onclick="compilerwindowhtml()">Custom HTML</button>
+        <button class="menu-btn"onclick="compilerwindowcss()">Custom CSS</button>
         <button class="menu-btn">About Oly</button>
       </div>
       <div id="exit" onclick="exitApp()"></div>
     </div>
 
-    <textarea id="editor" oninput="compileCSS(this)" placeholder="Digite seu CSS aqui..."></textarea>
+    <button onclick="editorsair()" id="sde">Sair</button>
+    <textarea class="editor" id="compilerwindowcss" onkeyup="compilercss(this)" placeholder="Digite seu CSS aqui."></textarea>
+    <textarea class="editor" id="compilerwindowhtml" onkeyup="compilerhtml(this)" placeholder="Digite seu HTML aqui."></textarea>
 
     <!--
    <style>
@@ -42,9 +45,17 @@
       id="webview-container"
     ></webview>
 
+      <div id="compilerhtml"></div>
+
+      <style id="compilercss"></style>
+
     <script>
-      function compileCSS(field) {
-        document.getElementById("dynamicCSS").textContent = field.value;
+      function compilerhtml(field,e) {
+        document.getElementById("compilerhtml").innerHTML = field.value
+      }
+
+     function compilercss(field,e) {
+        document.getElementById("compilercss").innerHTML = field.value
       }
     </script>
     <script src="script.js"></script>

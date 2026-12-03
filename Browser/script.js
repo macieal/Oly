@@ -34,6 +34,22 @@ function openmenu() {
   console.log("[Menu abriu]");
 }
 
+function compilerwindowhtml() {
+  document.getElementById("sde").style.display = "block";
+  document.getElementById("compilerwindowhtml").style.display = "grid";
+}
+
+function compilerwindowcss() {
+  document.getElementById("sde").style.display = "block";
+  document.getElementById("compilerwindowcss").style.display = "grid";
+}
+
+function editorsair() {
+  document.getElementById("compilerwindowcss").style.display = "none";
+  document.getElementById("compilerwindowhtml").style.display = "none";
+  document.getElementById("sde").style.display = "none";
+}
+
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
