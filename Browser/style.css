@@ -1,5 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@100..900&display=swap");
 
+:root {
+  --bguloso-color: rgb(20, 10, 41); /* --bguloso-color: rgb(40, 42, 54); */
+  --butbg-color: rgb(49, 28, 95); /* --butbg-color: rgb(47, 52, 80); */
+  --butbgt-color: rgb(80, 55, 134); /* --butbgt-color: rgb(14, 15, 22); */
+  --btext-color: white; /* --btext-color: white; */
+}
+
 * {
   margin: 0;
   user-select: none;
@@ -18,7 +25,7 @@ body {
   position: fixed;
   width: 100%;
   height: 3rem;
-  background: rgb(48, 48, 48);
+  background: var(--bguloso-color);
   overflow: hidden;
   z-index: 10;
   place-items: center;
@@ -49,9 +56,8 @@ body {
   background-image: url("./Icons/arrow.png");
   width: 1.25pc;
   height: 1.25rem;
-  opacity: 50%;
-  background-color: rgba(71, 71, 71);
-  border-radius: 1vw;
+  background-color: var(--butbg-color);
+  border-radius: 0.5vw;
   padding: 15px;
   transition: 500ms;
 }
@@ -64,9 +70,8 @@ body {
   background-image: url("./Icons/arrow.png");
   width: 1.25pc;
   height: 1.25rem;
-  opacity: 50%;
-  background-color: rgba(71, 71, 71);
-  border-radius: 1vw;
+  background-color: var(--butbg-color);
+  border-radius: 0.5vw;
   padding: 15px;
   transition: 500ms;
 }
@@ -79,23 +84,22 @@ body {
   background-image: url("./Icons/menu_100dp_E3E3E3_FILL0_wght400_GRAD0_opsz48.png");
   width: 1.25pc;
   height: 1.25rem;
-  opacity: 50%;
-  background-color: rgba(71, 71, 71);
-  border-radius: 1vw;
+  background-color: var(--butbg-color);
+  border-radius: 0.5vw;
   padding: 15px;
   transition: 0.5s;
-  position: fixed;
-  left: 90%;
+  margin-left: auto;
+  position: relative;
+  right: 5%;
 }
 
-#menu{
+#menu {
   width: 200px;
-  max-width: 500px;
   height: 250px;
   position: fixed;
-  right: 1%;
-  top: 6%;
-  background: rgb(48, 48, 48);
+  right: 0.5%;
+  top: 7%;
+  background: var(--bguloso-color);
   border-radius: 2vw;
   display: none;
   /*transform: translate(-50%, -50%);*/
@@ -103,13 +107,48 @@ body {
   align-items: center;
 }
 
-#sde{ z-index: 999999; border: none; display: none; width: 10vw; height: 6vh; background-color: black; color: white; border-radius: 20px; position: absolute; left:50% ; top: 90%; transform: translate(-50%, -50%); }
+#sde {
+  z-index: 999999;
+  border: none;
+  display: none;
+  width: 10vw;
+  height: 6vh;
+  background-color: var(--butbg-color);
+  color: white;
+  border-radius: 10vw;
+  position: absolute;
+  left: 50%;
+  top: 90%;
+  transform: translate(-50%, -50%);
+}
 
-.editor{ display: none; z-index: 999999; width: 70vw; height: 70vh; transform: translate(-50%, -50%); position: absolute; left: 50%; top: 50%; }
+.editor {
+  display: none;
+  z-index: 999999;
+  width: 70vw;
+  height: 70vh;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
 
-.menu-btn{ border: none; color: white; border-radius: 2vw; background-color: #7a7a7a; transition: 0.5s; width: 100%; padding: 20px; position: relative; display: flex; text-align: center; }
+.menu-btn {
+  border: none;
+  color: white;
+  border-radius: 2vw;
+  background-color: var(--butbg-color);
+  transition: 0.5s;
+  width: 100%;
+  padding: 20px;
+  position: relative;
+  display: flex;
+  text-align: center;
+}
 
-.menu-btn:hover{ background-color: #000000; }
+.menu-btn:hover {
+  background-color: var(--butbgt-color);
+}
 
 #seta-direita,
 #seta-esquerda {
@@ -120,24 +159,25 @@ body {
 #seta-direita:hover,
 #seta-esquerda:hover,
 #menu-icon:hover {
-  opacity: 100%;
+  opacity: 50%;
 }
 
 #search {
   position: absolute;
   left: 50%;
   top: 50%;
-  background-color: rgba(71, 71, 71);
+  background-color: var(--butbg-color);
   transform: translate(-50%, -50%);
   border-radius: 0.5vw;
-  color: white;
+  color: var(--btext-color);
   width: 75vw;
   height: 2rem;
   padding-left: 2.5vw;
   padding-right: 2.5vw;
   border: none;
-  font-size: 0.8rem;
+  font-size: 1rem;
   transition: 500ms;
+  text-decoration: none;
 }
 
 #search:focus {
@@ -145,7 +185,7 @@ body {
 }
 
 #search:hover {
-  opacity: 100%;
+  opacity: 50%;
   color: white;
 }
 
@@ -160,7 +200,6 @@ body {
   top: 50%;
   left: 14%;
   transform: translate(-50%, -50%);
-  opacity: 50%;
   transition: 0.5s;
 }
 
@@ -175,18 +214,17 @@ body {
   top: 50%;
   right: 12%;
   transform: translate(-50%, -50%);
-  opacity: 50%;
   transition: 0.5s;
 }
 
 #refresh-icon:hover,
-#search-icon:hover{
-  opacity: 100%;
+#search-icon:hover {
+  opacity: 50%;
 }
 
 #exit {
-  background-color: #5e5e5e;
-  padding: 10px 10px;
+  background-color: rgb(46, 27, 88);
+  padding: 12px 12px;
   position: absolute;
   left: 97%;
   top: 50%;
