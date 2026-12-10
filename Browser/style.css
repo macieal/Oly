@@ -123,6 +123,8 @@ body {
 }
 
 .editor {
+  background: var(--butbg-color);
+  color: var(--btext-color);
   display: none;
   z-index: 999999;
   width: 70vw;
@@ -131,6 +133,10 @@ body {
   position: absolute;
   left: 50%;
   top: 50%;
+  outline: none;
+  border-radius: 0.5vw;
+  padding: 1vw;
+  resize: none;
 }
 
 .menu-btn {
